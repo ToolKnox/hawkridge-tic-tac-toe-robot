@@ -207,6 +207,8 @@ mark (or draw it yourself with `draw_human` off) and answers. **0** stops the ar
 
 ## Bill of Material and build guide (PDF)
 
+- **Bill of Material (web page):** [open in the browser](https://toolknox.github.io/hawkridge-tic-tac-toe-robot/bill-of-material.html) - click straight through to each part.
+- More Hawkridge builds: [browse every project with its parts list](https://toolknox.github.io/?utm_source=github&utm_medium=readme&utm_campaign=tic-tac-toe-robot)
 - [Bill of Material (PDF)](docs/Tic-Tac-Toe%20Robot%20-%20Pen%20Arm%20That%20Draws%20the%20Grid%20and%20Never%20Loses%20-%20Bill%20of%20Material.pdf) - every part to buy, with shop links.
 - [Build Guide (PDF)](docs/Tic-Tac-Toe%20Robot%20-%20Pen%20Arm%20That%20Draws%20the%20Grid%20and%20Never%20Loses%20-%20Build%20Guide.pdf)
 
