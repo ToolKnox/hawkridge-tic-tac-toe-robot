@@ -1,0 +1,87 @@
+{
+ "base-plate": {
+  "stl": "out/stl/base-plate.stl",
+  "step": "out/step/base-plate.step",
+  "orientation": "bottom face on the bed (pockets up)",
+  "qty": 1,
+  "bbox": [
+   -107.5,
+   -107.5,
+   0.0,
+   107.5,
+   107.5,
+   13.6
+  ],
+  "volume_mm3": 254267.78,
+  "area_mm2": 101652.66
+ },
+ "tower": {
+  "stl": "out/stl/tower.stl",
+  "step": "out/step/tower.step",
+  "orientation": "top face on the bed (open bottom up)",
+  "qty": 1,
+  "bbox": [
+   -71.0,
+   -26.8,
+   0.0,
+   71.0,
+   26.8,
+   38.0
+  ],
+  "volume_mm3": 53385.9,
+  "area_mm2": 42923.29
+ },
+ "link-1": {
+  "stl": "out/stl/link-1.stl",
+  "step": "out/step/link-1.step",
+  "orientation": "top face on the bed (horn recess up)",
+  "qty": 1,
+  "bbox": [
+   -54.5,
+   -11.0,
+   -0.0,
+   54.5,
+   11.0,
+   6.0
+  ],
+  "volume_mm3": 11644.72,
+  "area_mm2": 6087.72
+ },
+ "link-2": {
+  "stl": "out/stl/link-2.stl",
+  "step": "out/step/link-2.step",
+  "orientation": "underside on the bed (head and posts up)",
+  "qty": 1,
+  "bbox": [
+   -54.0,
+   -12.0,
+   0.0,
+   54.0,
+   12.0,
+   17.2
+  ],
+  "volume_mm3": 14486.11,
+  "area_mm2": 7676.91
+ },
+ "pen-carrier": {
+  "stl": "out/stl/pen-carrier.stl",
+  "step": "out/step/pen-carrier.step",
+  "orientation": "collar top on the bed (tube up)",
+  "qty": 1,
+  "bbox": [
+   -14.0,
+   -17.5,
+   -0.0,
+   14.0,
+   17.5,
+   30.0
+  ],
+  "volume_mm3": 6362.77,
+  "area_mm2": 4426.75
+ },
+ "_assembly": {
+  "step": "out/step/tic-tac-toe-robot-assembly.step",
+  "parts": 43,
+  "pose": "pen down in the centre cell"
+ }
+}

@@ -1,0 +1,111 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1400" height="980" viewBox="0 0 1400 980" font-family="Helvetica, Arial, sans-serif" font-size="13">
+<rect width="1400" height="980" fill="#ffffff"/>
+<rect x="520" y="100" width="260" height="600" rx="8" fill="#e3f1f6" stroke="#333" stroke-width="1.5"/>
+<text x="650.0" y="120" text-anchor="middle" font-weight="bold">ESP32-S3-DevKitC-1</text>
+<text x="772" y="174" text-anchor="end">SERVO_SH GPIO4</text>
+<text x="772" y="234" text-anchor="end">SERVO_EL GPIO5</text>
+<text x="772" y="294" text-anchor="end">SERVO_PEN GPIO6</text>
+<text x="528" y="174">GPIO7 KP_R1</text>
+<text x="528" y="214">GPIO15 KP_R2</text>
+<text x="528" y="254">GPIO16 KP_R3</text>
+<text x="528" y="294">GPIO17 KP_R4</text>
+<text x="528" y="334">GPIO18 KP_C1</text>
+<text x="528" y="374">GPIO8 KP_C2</text>
+<text x="528" y="414">GPIO9 KP_C3</text>
+<text x="772" y="504" text-anchor="end">VSERVO GPIO10</text>
+<text x="528" y="570" font-size="12">GPIO38: RGB LED on the board (status)</text>
+<text x="650.0" y="634" text-anchor="middle">5V (from the diode)</text>
+<text x="650.0" y="674" text-anchor="middle">GND</text>
+<rect x="1000" y="80" width="300" height="100" rx="8" fill="#f3e3f0" stroke="#333" stroke-width="1.5"/>
+<text x="1150.0" y="100" text-anchor="middle" font-weight="bold">Shoulder servo (MG90S)</text>
+<text x="1010" y="130">orange: signal</text>
+<text x="1010" y="150" fill="#c00000">red: 5V rail</text>
+<text x="1010" y="170">brown: GND</text>
+<path d="M780,170 H860 V126 H1000" fill="none" stroke="#d07000" stroke-width="2.2"/>
+<circle cx="780" cy="170" r="3.5" fill="#d07000"/><circle cx="1000" cy="126" r="3.5" fill="#d07000"/>
+<rect x="1000" y="210" width="300" height="100" rx="8" fill="#f3e3f0" stroke="#333" stroke-width="1.5"/>
+<text x="1150.0" y="230" text-anchor="middle" font-weight="bold">Elbow servo (MG90S)</text>
+<text x="1010" y="260">orange: signal</text>
+<text x="1010" y="280" fill="#c00000">red: 5V rail</text>
+<text x="1010" y="300">brown: GND</text>
+<path d="M780,230 H880 V256 H1000" fill="none" stroke="#d07000" stroke-width="2.2"/>
+<circle cx="780" cy="230" r="3.5" fill="#d07000"/><circle cx="1000" cy="256" r="3.5" fill="#d07000"/>
+<rect x="1000" y="340" width="300" height="100" rx="8" fill="#f3e3f0" stroke="#333" stroke-width="1.5"/>
+<text x="1150.0" y="360" text-anchor="middle" font-weight="bold">Pen-lift servo (MG90S)</text>
+<text x="1010" y="390">orange: signal</text>
+<text x="1010" y="410" fill="#c00000">red: 5V rail</text>
+<text x="1010" y="430">brown: GND</text>
+<path d="M780,290 H900 V386 H1000" fill="none" stroke="#d07000" stroke-width="2.2"/>
+<circle cx="780" cy="290" r="3.5" fill="#d07000"/><circle cx="1000" cy="386" r="3.5" fill="#d07000"/>
+<rect x="1000" y="480" width="300" height="110" rx="8" fill="#eeeeee" stroke="#333" stroke-width="1.5"/>
+<text x="1150.0" y="500" text-anchor="middle" font-weight="bold">Servo-rail divider</text>
+<text x="1010" y="520">5V rail - 10k - GPIO10 - 10k - GND</text>
+<text x="1010" y="542">100 nF from GPIO10 to GND</text>
+<text x="1010" y="564">5.0 V on the rail gives 2.5 V</text>
+<path d="M780,500 H900 V516 H1000" fill="none" stroke="#555555" stroke-width="2.2"/>
+<circle cx="780" cy="500" r="3.5" fill="#555555"/><circle cx="1000" cy="516" r="3.5" fill="#555555"/>
+<rect x="60" y="90" width="300" height="420" rx="8" fill="#fff4cc" stroke="#333" stroke-width="1.5"/>
+<text x="210.0" y="110" text-anchor="middle" font-weight="bold">3x4 membrane keypad</text>
+<text x="70" y="154">pin 1 (row 1)</text>
+<path d="M360,150 H400 V170 H520" fill="none" stroke="#2a6a2a" stroke-width="2.2"/>
+<circle cx="360" cy="150" r="3.5" fill="#2a6a2a"/><circle cx="520" cy="170" r="3.5" fill="#2a6a2a"/>
+<text x="70" y="194">pin 2 (row 2)</text>
+<path d="M360,190 H412 V210 H520" fill="none" stroke="#2a6a2a" stroke-width="2.2"/>
+<circle cx="360" cy="190" r="3.5" fill="#2a6a2a"/><circle cx="520" cy="210" r="3.5" fill="#2a6a2a"/>
+<text x="70" y="234">pin 3 (row 3)</text>
+<path d="M360,230 H424 V250 H520" fill="none" stroke="#2a6a2a" stroke-width="2.2"/>
+<circle cx="360" cy="230" r="3.5" fill="#2a6a2a"/><circle cx="520" cy="250" r="3.5" fill="#2a6a2a"/>
+<text x="70" y="274">pin 4 (row 4)</text>
+<path d="M360,270 H436 V290 H520" fill="none" stroke="#2a6a2a" stroke-width="2.2"/>
+<circle cx="360" cy="270" r="3.5" fill="#2a6a2a"/><circle cx="520" cy="290" r="3.5" fill="#2a6a2a"/>
+<text x="70" y="314">pin 5 (column 1)</text>
+<path d="M360,310 H448 V330 H520" fill="none" stroke="#2a6a2a" stroke-width="2.2"/>
+<circle cx="360" cy="310" r="3.5" fill="#2a6a2a"/><circle cx="520" cy="330" r="3.5" fill="#2a6a2a"/>
+<text x="70" y="354">pin 6 (column 2)</text>
+<path d="M360,350 H460 V370 H520" fill="none" stroke="#2a6a2a" stroke-width="2.2"/>
+<circle cx="360" cy="350" r="3.5" fill="#2a6a2a"/><circle cx="520" cy="370" r="3.5" fill="#2a6a2a"/>
+<text x="70" y="394">pin 7 (column 3)</text>
+<path d="M360,390 H472 V410 H520" fill="none" stroke="#2a6a2a" stroke-width="2.2"/>
+<circle cx="360" cy="390" r="3.5" fill="#2a6a2a"/><circle cx="520" cy="410" r="3.5" fill="#2a6a2a"/>
+<text x="70" y="450" font-size="11">pins counted left to right, keys facing you,</text>
+<text x="70" y="466" font-size="11">tail at the bottom. Other keypads may differ:</text>
+<text x="70" y="482" font-size="11">the console command "keys" shows row and column.</text>
+<rect x="20" y="800" width="180" height="100" rx="8" fill="#dddddd" stroke="#333" stroke-width="1.5"/>
+<text x="110.0" y="820" text-anchor="middle" font-weight="bold">5 V 3 A adapter</text>
+<text x="30" y="862" font-size="11">plug-in, 5.5 x 2.1 mm,</text>
+<text x="30" y="878" font-size="11">centre positive</text>
+<rect x="230" y="800" width="160" height="100" rx="8" fill="#dddddd" stroke="#333" stroke-width="1.5"/>
+<text x="310.0" y="820" text-anchor="middle" font-weight="bold">Panel DC jack</text>
+<rect x="420" y="800" width="150" height="100" rx="8" fill="#f6d0d0" stroke="#333" stroke-width="1.5"/>
+<text x="495.0" y="820" text-anchor="middle" font-weight="bold">Rocker switch</text>
+<rect x="600" y="800" width="200" height="100" rx="8" fill="#f6e1e1" stroke="#333" stroke-width="1.5"/>
+<text x="700.0" y="820" text-anchor="middle" font-weight="bold">5V lever connector</text>
+<text x="610" y="856" font-size="11">5-port: switch out, servo red</text>
+<text x="610" y="871" font-size="11">pigtail, capacitor +,</text>
+<text x="610" y="886" font-size="11">divider top, diode anode</text>
+<rect x="830" y="800" width="170" height="100" rx="8" fill="#eeeeee" stroke="#333" stroke-width="1.5"/>
+<text x="915.0" y="820" text-anchor="middle" font-weight="bold">470 uF 16 V</text>
+<text x="840" y="862" font-size="11">across 5V rail and GND</text>
+<rect x="1030" y="800" width="160" height="100" rx="8" fill="#eeeeee" stroke="#333" stroke-width="1.5"/>
+<text x="1110.0" y="820" text-anchor="middle" font-weight="bold">Diode 1N5819</text>
+<text x="1040" y="862" font-size="11">band towards the ESP32</text>
+<rect x="1220" y="800" width="160" height="100" rx="8" fill="#e0e0f6" stroke="#333" stroke-width="1.5"/>
+<text x="1300.0" y="820" text-anchor="middle" font-weight="bold">GND lever connector</text>
+<text x="1230" y="856" font-size="11">5-port: jack -, servo</text>
+<text x="1230" y="871" font-size="11">brown pigtail, cap -,</text>
+<text x="1230" y="886" font-size="11">divider, ESP32 GND</text>
+<path d="M200,850 H230" stroke="#c00000" stroke-width="3" fill="none"/>
+<path d="M390,850 H420" stroke="#c00000" stroke-width="3" fill="none"/>
+<path d="M570,850 H600" stroke="#c00000" stroke-width="3" fill="none"/>
+<path d="M800,850 H830" stroke="#c00000" stroke-width="3" fill="none"/>
+<path d="M1000,850 H1030" stroke="#c00000" stroke-width="3" fill="none"/>
+<path d="M1110,800 V630 H780" stroke="#c00000" stroke-width="3" fill="none"/>
+<path d="M700,800 V770 H950 V146 H1000" stroke="#c00000" stroke-width="2" fill="none"/>
+<path d="M950,276 H1000 M950,406 H1000 M950,510 H1000" stroke="#c00000" stroke-width="2" fill="none"/>
+<path d="M1300,800 V670 H780" stroke="#333" stroke-width="3" fill="none"/>
+<text x="20" y="930" font-size="12">22 AWG from the jack through the switch to the lever connectors. The ESP32 gets 5 V only through the diode, so a USB cable never feeds the servos.</text>
+<text x="20" y="948" font-size="12">Servo pigtails: solder the three red servo leads to one 22 AWG red lead and the three browns to one black lead, heat shrink over each joint.</text>
+<text x="945" y="100" font-size="11" fill="#c00000" text-anchor="end">3 reds = 1 pigtail</text>
+<text x="30" y="40" font-size="20" font-weight="bold">Tic-tac-toe robot - wiring</text>
+<text x="30" y="64" font-size="12">Pin map is the single source for firmware-spec.md and the build guide. All grounds meet at the GND lever connector. No mains anywhere: plug-in 5 V adapter only.</text>
+</svg>

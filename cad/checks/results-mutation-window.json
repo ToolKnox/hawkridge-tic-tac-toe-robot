@@ -1,0 +1,1699 @@
+{
+ "ok": false,
+ "mutation": "window",
+ "stl": {
+  "base-plate": {
+   "triangles": 4706,
+   "vertices": 2345,
+   "non_manifold_edges": 0,
+   "misoriented_edges": 0,
+   "degenerate": 0,
+   "bbox": [
+    -107.5,
+    -107.5,
+    0.0,
+    107.5,
+    107.5,
+    13.6
+   ],
+   "cad_bbox": [
+    -107.5,
+    -107.5,
+    0.0,
+    107.5,
+    107.5,
+    13.6
+   ],
+   "bbox_max_dev": 0.0,
+   "bed_fit": true,
+   "ok": true,
+   "solid_cm3": 254.3,
+   "est_g": 200.5,
+   "est_min": 337.0
+  },
+  "tower": {
+   "triangles": 4084,
+   "vertices": 2030,
+   "non_manifold_edges": 0,
+   "misoriented_edges": 0,
+   "degenerate": 0,
+   "bbox": [
+    -71.0,
+    -26.8,
+    0.0,
+    71.0,
+    26.8,
+    38.0
+   ],
+   "cad_bbox": [
+    -71.0,
+    -26.8,
+    0.0,
+    71.0,
+    26.8,
+    38.0
+   ],
+   "bbox_max_dev": 0.0,
+   "bed_fit": true,
+   "ok": true,
+   "solid_cm3": 53.4,
+   "est_g": 64.6,
+   "est_min": 108.0
+  },
+  "link-1": {
+   "triangles": 3616,
+   "vertices": 1798,
+   "non_manifold_edges": 0,
+   "misoriented_edges": 0,
+   "degenerate": 0,
+   "bbox": [
+    -54.4966,
+    -11.0,
+    -0.0,
+    54.4966,
+    11.0,
+    6.0
+   ],
+   "cad_bbox": [
+    -54.5,
+    -11.0,
+    -0.0,
+    54.5,
+    11.0,
+    6.0
+   ],
+   "bbox_max_dev": 0.0034,
+   "bed_fit": true,
+   "ok": true,
+   "solid_cm3": 11.6,
+   "est_g": 10.7,
+   "est_min": 18.0
+  },
+  "link-2": {
+   "triangles": 4436,
+   "vertices": 2208,
+   "non_manifold_edges": 0,
+   "misoriented_edges": 0,
+   "degenerate": 0,
+   "bbox": [
+    -53.9966,
+    -11.997,
+    0.0,
+    54.0,
+    11.997,
+    17.2
+   ],
+   "cad_bbox": [
+    -54.0,
+    -12.0,
+    0.0,
+    54.0,
+    12.0,
+    17.2
+   ],
+   "bbox_max_dev": 0.0034,
+   "bed_fit": true,
+   "ok": true,
+   "solid_cm3": 14.5,
+   "est_g": 13.4,
+   "est_min": 22.0
+  },
+  "pen-carrier": {
+   "triangles": 2142,
+   "vertices": 1069,
+   "non_manifold_edges": 0,
+   "misoriented_edges": 0,
+   "degenerate": 0,
+   "bbox": [
+    -14.0,
+    -17.5,
+    0.0,
+    14.0,
+    17.5,
+    30.0
+   ],
+   "cad_bbox": [
+    -14.0,
+    -17.5,
+    -0.0,
+    14.0,
+    17.5,
+    30.0
+   ],
+   "bbox_max_dev": 0.0,
+   "bed_fit": true,
+   "ok": true,
+   "solid_cm3": 6.4,
+   "est_g": 7.0,
+   "est_min": 12.0
+  }
+ },
+ "interference": {
+  "pen down, centre cell": [
+   {
+    "a": "carrier",
+    "b": "insert_clamp",
+    "volume_mm3": 14.7975,
+    "declared": "heat-set insert (melt-in)"
+   },
+   {
+    "a": "horn_el",
+    "b": "screw_hel0",
+    "volume_mm3": 3.7699,
+    "declared": "self-tapper cuts through the 1.0 mm horn hole"
+   },
+   {
+    "a": "horn_el",
+    "b": "screw_hel1",
+    "volume_mm3": 3.7699,
+    "declared": "self-tapper cuts through the 1.0 mm horn hole"
+   },
+   {
+    "a": "horn_sh",
+    "b": "screw_hsh0",
+    "volume_mm3": 3.7699,
+    "declared": "self-tapper cuts through the 1.0 mm horn hole"
+   },
+   {
+    "a": "horn_sh",
+    "b": "screw_hsh1",
+    "volume_mm3": 3.7699,
+    "declared": "self-tapper cuts through the 1.0 mm horn hole"
+   },
+   {
+    "a": "insert_T0",
+    "b": "tower",
+    "volume_mm3": 15.0419,
+    "declared": "heat-set insert (melt-in)"
+   },
+   {
+    "a": "insert_T1",
+    "b": "tower",
+    "volume_mm3": 15.0419,
+    "declared": "heat-set insert (melt-in)"
+   },
+   {
+    "a": "insert_T2",
+    "b": "tower",
+    "volume_mm3": 15.0419,
+    "declared": "heat-set insert (melt-in)"
+   },
+   {
+    "a": "insert_T3",
+    "b": "tower",
+    "volume_mm3": 15.0419,
+    "declared": "heat-set insert (melt-in)"
+   },
+   {
+    "a": "link1",
+    "b": "screw_elear0",
+    "volume_mm3": 4.7949,
+    "declared": "self-tapping thread in a 1.7 mm pilot"
+   },
+   {
+    "a": "link1",
+    "b": "screw_elear1",
+    "volume_mm3": 4.7949,
+    "declared": "self-tapping thread in a 1.7 mm pilot"
+   },
+   {
+    "a": "link1",
+    "b": "screw_hsh0",
+    "volume_mm3": 3.6615,
+    "declared": "self-tapping thread in a 1.7 mm pilot"
+   },
+   {
+    "a": "link1",
+    "b": "screw_hsh1",
+    "volume_mm3": 3.6615,
+    "declared": "self-tapping thread in a 1.7 mm pilot"
+   },
+   {
+    "a": "link2",
+    "b": "screw_hel0",
+    "volume_mm3": 3.6615,
+    "declared": "self-tapping thread in a 1.7 mm pilot"
+   },
+   {
+    "a": "link2",
+    "b": "screw_hel1",
+    "volume_mm3": 3.6615,
+    "declared": "self-tapping thread in a 1.7 mm pilot"
+   },
+   {
+    "a": "link2",
+    "b": "screw_liftear0",
+    "volume_mm3": 4.7949,
+    "declared": "self-tapping thread in a 1.7 mm pilot"
+   },
+   {
+    "a": "link2",
+    "b": "screw_liftear1",
+    "volume_mm3": 4.7949,
+    "declared": "self-tapping thread in a 1.7 mm pilot"
+   },
+   {
+    "a": "screw_shear0",
+    "b": "tower",
+    "volume_mm3": 4.7949,
+    "declared": "self-tapping thread in a 1.7 mm pilot"
+   },
+   {
+    "a": "screw_shear1",
+    "b": "tower",
+    "volume_mm3": 4.7949,
+    "declared": "self-tapping thread in a 1.7 mm pilot"
+   },
+   {
+    "a": "screw_splel",
+    "b": "servo_el",
+    "volume_mm3": 3.1416,
+    "declared": "spline screw in the servo spline"
+   },
+   {
+    "a": "screw_spllift",
+    "b": "servo_lift",
+    "volume_mm3": 3.1416,
+    "declared": "spline screw in the servo spline"
+   },
+   {
+    "a": "screw_splsh",
+    "b": "servo_sh",
+    "volume_mm3": 3.1416,
+    "declared": "spline screw in the servo spline"
+   }
+  ],
+  "pen up, park point": [
+   {
+    "a": "carrier",
+    "b": "insert_clamp",
+    "volume_mm3": 14.7975,
+    "declared": "heat-set insert (melt-in)"
+   },
+   {
+    "a": "horn_el",
+    "b": "screw_hel0",
+    "volume_mm3": 3.7699,
+    "declared": "self-tapper cuts through the 1.0 mm horn hole"
+   },
+   {
+    "a": "horn_el",
+    "b": "screw_hel1",
+    "volume_mm3": 3.7699,
+    "declared": "self-tapper cuts through the 1.0 mm horn hole"
+   },
+   {
+    "a": "horn_sh",
+    "b": "screw_hsh0",
+    "volume_mm3": 3.7699,
+    "declared": "self-tapper cuts through the 1.0 mm horn hole"
+   },
+   {
+    "a": "horn_sh",
+    "b": "screw_hsh1",
+    "volume_mm3": 3.7699,
+    "declared": "self-tapper cuts through the 1.0 mm horn hole"
+   },
+   {
+    "a": "insert_T0",
+    "b": "tower",
+    "volume_mm3": 15.0419,
+    "declared": "heat-set insert (melt-in)"
+   },
+   {
+    "a": "insert_T1",
+    "b": "tower",
+    "volume_mm3": 15.0419,
+    "declared": "heat-set insert (melt-in)"
+   },
+   {
+    "a": "insert_T2",
+    "b": "tower",
+    "volume_mm3": 15.0419,
+    "declared": "heat-set insert (melt-in)"
+   },
+   {
+    "a": "insert_T3",
+    "b": "tower",
+    "volume_mm3": 15.0419,
+    "declared": "heat-set insert (melt-in)"
+   },
+   {
+    "a": "link1",
+    "b": "screw_elear0",
+    "volume_mm3": 4.7949,
+    "declared": "self-tapping thread in a 1.7 mm pilot"
+   },
+   {
+    "a": "link1",
+    "b": "screw_elear1",
+    "volume_mm3": 4.7949,
+    "declared": "self-tapping thread in a 1.7 mm pilot"
+   },
+   {
+    "a": "link1",
+    "b": "screw_hsh0",
+    "volume_mm3": 3.6615,
+    "declared": "self-tapping thread in a 1.7 mm pilot"
+   },
+   {
+    "a": "link1",
+    "b": "screw_hsh1",
+    "volume_mm3": 3.6615,
+    "declared": "self-tapping thread in a 1.7 mm pilot"
+   },
+   {
+    "a": "link2",
+    "b": "screw_hel0",
+    "volume_mm3": 3.6615,
+    "declared": "self-tapping thread in a 1.7 mm pilot"
+   },
+   {
+    "a": "link2",
+    "b": "screw_hel1",
+    "volume_mm3": 3.6615,
+    "declared": "self-tapping thread in a 1.7 mm pilot"
+   },
+   {
+    "a": "link2",
+    "b": "screw_liftear0",
+    "volume_mm3": 4.7949,
+    "declared": "self-tapping thread in a 1.7 mm pilot"
+   },
+   {
+    "a": "link2",
+    "b": "screw_liftear1",
+    "volume_mm3": 4.7949,
+    "declared": "self-tapping thread in a 1.7 mm pilot"
+   },
+   {
+    "a": "screw_shear0",
+    "b": "tower",
+    "volume_mm3": 4.7949,
+    "declared": "self-tapping thread in a 1.7 mm pilot"
+   },
+   {
+    "a": "screw_shear1",
+    "b": "tower",
+    "volume_mm3": 4.7949,
+    "declared": "self-tapping thread in a 1.7 mm pilot"
+   },
+   {
+    "a": "screw_splel",
+    "b": "servo_el",
+    "volume_mm3": 3.1416,
+    "declared": "spline screw in the servo spline"
+   },
+   {
+    "a": "screw_spllift",
+    "b": "servo_lift",
+    "volume_mm3": 3.1416,
+    "declared": "spline screw in the servo spline"
+   },
+   {
+    "a": "screw_splsh",
+    "b": "servo_sh",
+    "volume_mm3": 3.1416,
+    "declared": "spline screw in the servo spline"
+   }
+  ]
+ },
+ "holes": {
+  "pen down, centre cell": [
+   {
+    "item": "tower T0 M3x8 ISO 4762",
+    "parts": {
+     "base": {
+      "hole_d": 3.4,
+      "axis_offset": 0.0,
+      "ok": true
+     },
+     "tower": {
+      "hole_d": 4.0,
+      "axis_offset": 0.0,
+      "ok": true
+     },
+     "insert_T0": {
+      "hole_d": 3.0,
+      "axis_offset": 0.0,
+      "ok": true
+     },
+     "screw_T0": {
+      "hole_d": 3.0,
+      "axis_offset": 0.0,
+      "ok": true
+     }
+    }
+   },
+   {
+    "item": "tower T1 M3x8 ISO 4762",
+    "parts": {
+     "base": {
+      "hole_d": 3.4,
+      "axis_offset": 0.0,
+      "ok": true
+     },
+     "tower": {
+      "hole_d": 4.0,
+      "axis_offset": 0.0,
+      "ok": true
+     },
+     "insert_T1": {
+      "hole_d": 3.0,
+      "axis_offset": 0.0,
+      "ok": true
+     },
+     "screw_T1": {
+      "hole_d": 3.0,
+      "axis_offset": 0.0,
+      "ok": true
+     }
+    }
+   },
+   {
+    "item": "tower T2 M3x8 ISO 4762",
+    "parts": {
+     "base": {
+      "hole_d": 3.4,
+      "axis_offset": 0.0,
+      "ok": true
+     },
+     "tower": {
+      "hole_d": 4.0,
+      "axis_offset": 0.0,
+      "ok": true
+     },
+     "insert_T2": {
+      "hole_d": 3.0,
+      "axis_offset": 0.0,
+      "ok": true
+     },
+     "screw_T2": {
+      "hole_d": 3.0,
+      "axis_offset": 0.0,
+      "ok": true
+     }
+    }
+   },
+   {
+    "item": "tower T3 M3x8 ISO 4762",
+    "parts": {
+     "base": {
+      "hole_d": 3.4,
+      "axis_offset": 0.0,
+      "ok": true
+     },
+     "tower": {
+      "hole_d": 4.0,
+      "axis_offset": 0.0,
+      "ok": true
+     },
+     "insert_T3": {
+      "hole_d": 3.0,
+      "axis_offset": 0.0,
+      "ok": true
+     },
+     "screw_T3": {
+      "hole_d": 3.0,
+      "axis_offset": 0.0,
+      "ok": true
+     }
+    }
+   },
+   {
+    "item": "shoulder ear 0 M2x8",
+    "parts": {
+     "servo_sh": {
+      "hole_d": 2.0,
+      "axis_offset": 0.0,
+      "ok": true
+     },
+     "tower": {
+      "hole_d": 1.7,
+      "axis_offset": 0.0,
+      "ok": true
+     },
+     "screw_shear0": {
+      "hole_d": 2.0,
+      "axis_offset": 0.0,
+      "ok": true
+     }
+    }
+   },
+   {
+    "item": "shoulder ear 1 M2x8",
+    "parts": {
+     "servo_sh": {
+      "hole_d": 2.0,
+      "axis_offset": 0.0,
+      "ok": true
+     },
+     "tower": {
+      "hole_d": 1.7,
+      "axis_offset": 0.0,
+      "ok": true
+     },
+     "screw_shear1": {
+      "hole_d": 2.0,
+      "axis_offset": 0.0,
+      "ok": true
+     }
+    }
+   },
+   {
+    "item": "shoulder horn 0 M2x6",
+    "parts": {
+     "horn_sh": {
+      "hole_d": 1.0,
+      "axis_offset": 0.0,
+      "ok": true
+     },
+     "link1": {
+      "hole_d": 1.7,
+      "axis_offset": 0.0,
+      "ok": true
+     },
+     "screw_hsh0": {
+      "hole_d": 2.0,
+      "axis_offset": 0.0,
+      "ok": true
+     }
+    }
+   },
+   {
+    "item": "elbow horn 0 M2x6",
+    "parts": {
+     "horn_el": {
+      "hole_d": 1.0,
+      "axis_offset": 0.0,
+      "ok": true
+     },
+     "link2": {
+      "hole_d": 1.7,
+      "axis_offset": 0.0,
+      "ok": true
+     },
+     "screw_hel0": {
+      "hole_d": 2.0,
+      "axis_offset": 0.0,
+      "ok": true
+     }
+    }
+   },
+   {
+    "item": "shoulder horn 1 M2x6",
+    "parts": {
+     "horn_sh": {
+      "hole_d": 1.0,
+      "axis_offset": 0.0,
+      "ok": true
+     },
+     "link1": {
+      "hole_d": 1.7,
+      "axis_offset": 0.0,
+      "ok": true
+     },
+     "screw_hsh1": {
+      "hole_d": 2.0,
+      "axis_offset": 0.0,
+      "ok": true
+     }
+    }
+   },
+   {
+    "item": "elbow horn 1 M2x6",
+    "parts": {
+     "horn_el": {
+      "hole_d": 1.0,
+      "axis_offset": 0.0,
+      "ok": true
+     },
+     "link2": {
+      "hole_d": 1.7,
+      "axis_offset": 0.0,
+      "ok": true
+     },
+     "screw_hel1": {
+      "hole_d": 2.0,
+      "axis_offset": 0.0,
+      "ok": true
+     }
+    }
+   },
+   {
+    "item": "elbow ear 0 M2x8",
+    "parts": {
+     "servo_el": {
+      "hole_d": 2.0,
+      "axis_offset": 0.0,
+      "ok": true
+     },
+     "link1": {
+      "hole_d": 1.7,
+      "axis_offset": 0.0,
+      "ok": true
+     },
+     "screw_elear0": {
+      "hole_d": 2.0,
+      "axis_offset": 0.0,
+      "ok": true
+     }
+    }
+   },
+   {
+    "item": "elbow ear 1 M2x8",
+    "parts": {
+     "servo_el": {
+      "hole_d": 2.0,
+      "axis_offset": 0.0,
+      "ok": true
+     },
+     "link1": {
+      "hole_d": 1.7,
+      "axis_offset": 0.0,
+      "ok": true
+     },
+     "screw_elear1": {
+      "hole_d": 2.0,
+      "axis_offset": 0.0,
+      "ok": true
+     }
+    }
+   },
+   {
+    "item": "lift ear 0 M2x8",
+    "parts": {
+     "servo_lift": {
+      "hole_d": 2.0,
+      "axis_offset": 0.0,
+      "ok": true
+     },
+     "link2": {
+      "hole_d": 1.7,
+      "axis_offset": 0.0,
+      "ok": true
+     },
+     "screw_liftear0": {
+      "hole_d": 2.0,
+      "axis_offset": 0.0,
+      "ok": true
+     }
+    }
+   },
+   {
+    "item": "lift ear 1 M2x8",
+    "parts": {
+     "servo_lift": {
+      "hole_d": 2.0,
+      "axis_offset": 0.0,
+      "ok": true
+     },
+     "link2": {
+      "hole_d": 1.7,
+      "axis_offset": 0.0,
+      "ok": true
+     },
+     "screw_liftear1": {
+      "hole_d": 2.0,
+      "axis_offset": 0.0,
+      "ok": true
+     }
+    }
+   },
+   {
+    "item": "shoulder axis (spline screw)",
+    "parts": {
+     "servo_sh": {
+      "hole_d": 4.8,
+      "axis_offset": 0.0,
+      "ok": true
+     },
+     "horn_sh": {
+      "hole_d": 4.8,
+      "axis_offset": 0.0,
+      "ok": true
+     },
+     "link1": {
+      "hole_d": 5.0,
+      "axis_offset": 0.0,
+      "ok": true
+     },
+     "screw_splsh": {
+      "hole_d": 2.0,
+      "axis_offset": 0.0,
+      "ok": true
+     }
+    }
+   },
+   {
+    "item": "elbow axis (spline screw)",
+    "parts": {
+     "servo_el": {
+      "hole_d": 4.8,
+      "axis_offset": 0.0,
+      "ok": true
+     },
+     "horn_el": {
+      "hole_d": 4.8,
+      "axis_offset": 0.0,
+      "ok": true
+     },
+     "link2": {
+      "hole_d": 5.0,
+      "axis_offset": 0.0,
+      "ok": true
+     },
+     "screw_splel": {
+      "hole_d": 2.0,
+      "axis_offset": 0.0,
+      "ok": true
+     }
+    }
+   },
+   {
+    "item": "lift axis (spline screw)",
+    "parts": {
+     "servo_lift": {
+      "hole_d": 4.8,
+      "axis_offset": 0.0,
+      "ok": true
+     },
+     "horn_lift": {
+      "hole_d": 4.8,
+      "axis_offset": 0.0,
+      "ok": true
+     },
+     "screw_spllift": {
+      "hole_d": 2.0,
+      "axis_offset": 0.0,
+      "ok": true
+     }
+    }
+   },
+   {
+    "item": "pen axis",
+    "parts": {
+     "link2": {
+      "hole_d": 16.6,
+      "axis_offset": 0.0,
+      "ok": true
+     },
+     "carrier": {
+      "hole_d": 12.0,
+      "axis_offset": 0.0,
+      "ok": true
+     },
+     "pen": {
+      "hole_d": 10.0,
+      "axis_offset": 0.0,
+      "ok": true
+     }
+    }
+   },
+   {
+    "item": "pen clamp M3x12",
+    "parts": {
+     "carrier": {
+      "hole_d": 4.0,
+      "axis_offset": 0.0,
+      "ok": true
+     },
+     "insert_clamp": {
+      "hole_d": 3.0,
+      "axis_offset": 0.0,
+      "ok": true
+     },
+     "screw_clamp": {
+      "hole_d": 3.0,
+      "axis_offset": 0.0,
+      "ok": true
+     }
+    }
+   }
+  ],
+  "pen up, park point": [
+   {
+    "item": "tower T0 M3x8 ISO 4762",
+    "parts": {
+     "base": {
+      "hole_d": 3.4,
+      "axis_offset": 0.0,
+      "ok": true
+     },
+     "tower": {
+      "hole_d": 4.0,
+      "axis_offset": 0.0,
+      "ok": true
+     },
+     "insert_T0": {
+      "hole_d": 3.0,
+      "axis_offset": 0.0,
+      "ok": true
+     },
+     "screw_T0": {
+      "hole_d": 3.0,
+      "axis_offset": 0.0,
+      "ok": true
+     }
+    }
+   },
+   {
+    "item": "tower T1 M3x8 ISO 4762",
+    "parts": {
+     "base": {
+      "hole_d": 3.4,
+      "axis_offset": 0.0,
+      "ok": true
+     },
+     "tower": {
+      "hole_d": 4.0,
+      "axis_offset": 0.0,
+      "ok": true
+     },
+     "insert_T1": {
+      "hole_d": 3.0,
+      "axis_offset": 0.0,
+      "ok": true
+     },
+     "screw_T1": {
+      "hole_d": 3.0,
+      "axis_offset": 0.0,
+      "ok": true
+     }
+    }
+   },
+   {
+    "item": "tower T2 M3x8 ISO 4762",
+    "parts": {
+     "base": {
+      "hole_d": 3.4,
+      "axis_offset": 0.0,
+      "ok": true
+     },
+     "tower": {
+      "hole_d": 4.0,
+      "axis_offset": 0.0,
+      "ok": true
+     },
+     "insert_T2": {
+      "hole_d": 3.0,
+      "axis_offset": 0.0,
+      "ok": true
+     },
+     "screw_T2": {
+      "hole_d": 3.0,
+      "axis_offset": 0.0,
+      "ok": true
+     }
+    }
+   },
+   {
+    "item": "tower T3 M3x8 ISO 4762",
+    "parts": {
+     "base": {
+      "hole_d": 3.4,
+      "axis_offset": 0.0,
+      "ok": true
+     },
+     "tower": {
+      "hole_d": 4.0,
+      "axis_offset": 0.0,
+      "ok": true
+     },
+     "insert_T3": {
+      "hole_d": 3.0,
+      "axis_offset": 0.0,
+      "ok": true
+     },
+     "screw_T3": {
+      "hole_d": 3.0,
+      "axis_offset": 0.0,
+      "ok": true
+     }
+    }
+   },
+   {
+    "item": "shoulder ear 0 M2x8",
+    "parts": {
+     "servo_sh": {
+      "hole_d": 2.0,
+      "axis_offset": 0.0,
+      "ok": true
+     },
+     "tower": {
+      "hole_d": 1.7,
+      "axis_offset": 0.0,
+      "ok": true
+     },
+     "screw_shear0": {
+      "hole_d": 2.0,
+      "axis_offset": 0.0,
+      "ok": true
+     }
+    }
+   },
+   {
+    "item": "shoulder ear 1 M2x8",
+    "parts": {
+     "servo_sh": {
+      "hole_d": 2.0,
+      "axis_offset": 0.0,
+      "ok": true
+     },
+     "tower": {
+      "hole_d": 1.7,
+      "axis_offset": 0.0,
+      "ok": true
+     },
+     "screw_shear1": {
+      "hole_d": 2.0,
+      "axis_offset": 0.0,
+      "ok": true
+     }
+    }
+   },
+   {
+    "item": "shoulder horn 0 M2x6",
+    "parts": {
+     "horn_sh": {
+      "hole_d": 1.0,
+      "axis_offset": 0.0,
+      "ok": true
+     },
+     "link1": {
+      "hole_d": 1.7,
+      "axis_offset": 0.0,
+      "ok": true
+     },
+     "screw_hsh0": {
+      "hole_d": 2.0,
+      "axis_offset": 0.0,
+      "ok": true
+     }
+    }
+   },
+   {
+    "item": "elbow horn 0 M2x6",
+    "parts": {
+     "horn_el": {
+      "hole_d": 1.0,
+      "axis_offset": 0.0,
+      "ok": true
+     },
+     "link2": {
+      "hole_d": 1.7,
+      "axis_offset": 0.0,
+      "ok": true
+     },
+     "screw_hel0": {
+      "hole_d": 2.0,
+      "axis_offset": 0.0,
+      "ok": true
+     }
+    }
+   },
+   {
+    "item": "shoulder horn 1 M2x6",
+    "parts": {
+     "horn_sh": {
+      "hole_d": 1.0,
+      "axis_offset": 0.0,
+      "ok": true
+     },
+     "link1": {
+      "hole_d": 1.7,
+      "axis_offset": 0.0,
+      "ok": true
+     },
+     "screw_hsh1": {
+      "hole_d": 2.0,
+      "axis_offset": 0.0,
+      "ok": true
+     }
+    }
+   },
+   {
+    "item": "elbow horn 1 M2x6",
+    "parts": {
+     "horn_el": {
+      "hole_d": 1.0,
+      "axis_offset": 0.0,
+      "ok": true
+     },
+     "link2": {
+      "hole_d": 1.7,
+      "axis_offset": 0.0,
+      "ok": true
+     },
+     "screw_hel1": {
+      "hole_d": 2.0,
+      "axis_offset": 0.0,
+      "ok": true
+     }
+    }
+   },
+   {
+    "item": "elbow ear 0 M2x8",
+    "parts": {
+     "servo_el": {
+      "hole_d": 2.0,
+      "axis_offset": 0.0,
+      "ok": true
+     },
+     "link1": {
+      "hole_d": 1.7,
+      "axis_offset": 0.0,
+      "ok": true
+     },
+     "screw_elear0": {
+      "hole_d": 2.0,
+      "axis_offset": 0.0,
+      "ok": true
+     }
+    }
+   },
+   {
+    "item": "elbow ear 1 M2x8",
+    "parts": {
+     "servo_el": {
+      "hole_d": 2.0,
+      "axis_offset": 0.0,
+      "ok": true
+     },
+     "link1": {
+      "hole_d": 1.7,
+      "axis_offset": 0.0,
+      "ok": true
+     },
+     "screw_elear1": {
+      "hole_d": 2.0,
+      "axis_offset": 0.0,
+      "ok": true
+     }
+    }
+   },
+   {
+    "item": "lift ear 0 M2x8",
+    "parts": {
+     "servo_lift": {
+      "hole_d": 2.0,
+      "axis_offset": 0.0,
+      "ok": true
+     },
+     "link2": {
+      "hole_d": 1.7,
+      "axis_offset": 0.0,
+      "ok": true
+     },
+     "screw_liftear0": {
+      "hole_d": 2.0,
+      "axis_offset": 0.0,
+      "ok": true
+     }
+    }
+   },
+   {
+    "item": "lift ear 1 M2x8",
+    "parts": {
+     "servo_lift": {
+      "hole_d": 2.0,
+      "axis_offset": 0.0,
+      "ok": true
+     },
+     "link2": {
+      "hole_d": 1.7,
+      "axis_offset": 0.0,
+      "ok": true
+     },
+     "screw_liftear1": {
+      "hole_d": 2.0,
+      "axis_offset": 0.0,
+      "ok": true
+     }
+    }
+   },
+   {
+    "item": "shoulder axis (spline screw)",
+    "parts": {
+     "servo_sh": {
+      "hole_d": 4.8,
+      "axis_offset": 0.0,
+      "ok": true
+     },
+     "horn_sh": {
+      "hole_d": 4.8,
+      "axis_offset": 0.0,
+      "ok": true
+     },
+     "link1": {
+      "hole_d": 5.0,
+      "axis_offset": 0.0,
+      "ok": true
+     },
+     "screw_splsh": {
+      "hole_d": 2.0,
+      "axis_offset": 0.0,
+      "ok": true
+     }
+    }
+   },
+   {
+    "item": "elbow axis (spline screw)",
+    "parts": {
+     "servo_el": {
+      "hole_d": 4.8,
+      "axis_offset": 0.0,
+      "ok": true
+     },
+     "horn_el": {
+      "hole_d": 4.8,
+      "axis_offset": 0.0,
+      "ok": true
+     },
+     "link2": {
+      "hole_d": 5.0,
+      "axis_offset": 0.0,
+      "ok": true
+     },
+     "screw_splel": {
+      "hole_d": 2.0,
+      "axis_offset": 0.0,
+      "ok": true
+     }
+    }
+   },
+   {
+    "item": "lift axis (spline screw)",
+    "parts": {
+     "servo_lift": {
+      "hole_d": 4.8,
+      "axis_offset": 0.0,
+      "ok": true
+     },
+     "horn_lift": {
+      "hole_d": 4.8,
+      "axis_offset": 0.0,
+      "ok": true
+     },
+     "screw_spllift": {
+      "hole_d": 2.0,
+      "axis_offset": 0.0,
+      "ok": true
+     }
+    }
+   },
+   {
+    "item": "pen axis",
+    "parts": {
+     "link2": {
+      "hole_d": 16.6,
+      "axis_offset": 0.0,
+      "ok": true
+     },
+     "carrier": {
+      "hole_d": 12.0,
+      "axis_offset": 0.0,
+      "ok": true
+     },
+     "pen": {
+      "hole_d": 10.0,
+      "axis_offset": 0.0,
+      "ok": true
+     }
+    }
+   },
+   {
+    "item": "pen clamp M3x12",
+    "parts": {
+     "carrier": {
+      "hole_d": 4.0,
+      "axis_offset": 0.0,
+      "ok": true
+     },
+     "insert_clamp": {
+      "hole_d": 3.0,
+      "axis_offset": 0.0,
+      "ok": true
+     },
+     "screw_clamp": {
+      "hole_d": 3.0,
+      "axis_offset": 0.0,
+      "ok": true
+     }
+    }
+   }
+  ]
+ },
+ "parts_count": 43,
+ "holes_worst_offset": 0.0,
+ "travel": {
+  "points": 369,
+  "unreachable": 0,
+  "outside_window": 135,
+  "s1_range": [
+   99.3,
+   201.4
+  ],
+  "s2_range": [
+   40.5,
+   140.2
+  ],
+  "clearance_poses": 131,
+  "min_clearances": {
+   "pen tip to card (pen down, must touch)": [
+    0.0,
+    [
+     -48.0,
+     55.0
+    ]
+   ],
+   "pen tip to pocket floor (pen down: the card lies between)": [
+    0.25,
+    [
+     -48.0,
+     55.0
+    ]
+   ],
+   "link1:link1 / servo_sh": [
+    1.98,
+    [
+     48.0,
+     151.0
+    ]
+   ],
+   "link2:link2 / link1:servo_el": [
+    1.98,
+    [
+     48.0,
+     151.0
+    ]
+   ],
+   "link1:servo_el / tower": [
+    2.9,
+    [
+     48.0,
+     55.0
+    ]
+   ],
+   "link1:screw_hsh0 / servo_sh": [
+    4.1,
+    [
+     -36.0,
+     67.0
+    ]
+   ],
+   "link2:screw_hel0 / link1:servo_el": [
+    4.1,
+    [
+     -48.0,
+     55.0
+    ]
+   ],
+   "link2:screw_hel1 / link1:servo_el": [
+    4.1,
+    [
+     -12.0,
+     55.0
+    ]
+   ],
+   "link1:screw_hsh1 / servo_sh": [
+    4.86,
+    [
+     36.0,
+     139.0
+    ]
+   ],
+   "link2:pen / base": [
+    5.851,
+    [
+     -67.8,
+     70.3
+    ]
+   ],
+   "link2:pen / card": [
+    6.401,
+    [
+     -48.0,
+     55.0
+    ]
+   ],
+   "link2:pen / keypad": [
+    10.846,
+    [
+     48.0,
+     151.0
+    ]
+   ],
+   "link2:servo_lift / link1:servo_el": [
+    26.071,
+    [
+     6.7,
+     61.0
+    ]
+   ],
+   "link2:pen / link1:link1": [
+    37.118,
+    [
+     -12.0,
+     55.0
+    ]
+   ]
+  }
+ },
+ "lift": {
+  "samples": [
+   {
+    "theta": -15.0,
+    "lift": 0.0,
+    "horn_carrier_overlap": 0.0,
+    "horn_link2": 2.7,
+    "carrier_link2_gap": 0.3,
+    "carrier_servo": 1.55,
+    "tip_centre_u_rel": -10.48
+   },
+   {
+    "theta": -13.0,
+    "lift": 0.0,
+    "horn_carrier_overlap": 0.0,
+    "horn_link2": 2.7,
+    "carrier_link2_gap": 0.3,
+    "carrier_servo": 1.55,
+    "tip_centre_u_rel": -10.36
+   },
+   {
+    "theta": -11.0,
+    "lift": 0.0,
+    "horn_carrier_overlap": 0.0,
+    "horn_link2": 2.7,
+    "carrier_link2_gap": 0.3,
+    "carrier_servo": 1.55,
+    "tip_centre_u_rel": -10.26
+   },
+   {
+    "theta": -9.0,
+    "lift": 0.0,
+    "horn_carrier_overlap": 0.0,
+    "horn_link2": 2.7,
+    "carrier_link2_gap": 0.3,
+    "carrier_servo": 1.55,
+    "tip_centre_u_rel": -10.17
+   },
+   {
+    "theta": -7.0,
+    "lift": 0.0,
+    "horn_carrier_overlap": 0.0,
+    "horn_link2": 2.7,
+    "carrier_link2_gap": 0.3,
+    "carrier_servo": 1.55,
+    "tip_centre_u_rel": -10.1
+   },
+   {
+    "theta": -5.0,
+    "lift": 0.0,
+    "horn_carrier_overlap": 0.0,
+    "horn_link2": 2.7,
+    "carrier_link2_gap": 0.3,
+    "carrier_servo": 1.55,
+    "tip_centre_u_rel": -10.05
+   },
+   {
+    "theta": -3.0,
+    "lift": 0.0,
+    "horn_carrier_overlap": 0.0,
+    "horn_link2": 2.7,
+    "carrier_link2_gap": 0.3,
+    "carrier_servo": 1.55,
+    "tip_centre_u_rel": -10.02
+   },
+   {
+    "theta": -1.0,
+    "lift": 0.0,
+    "horn_carrier_overlap": 0.0,
+    "horn_link2": 2.7,
+    "carrier_link2_gap": 0.3,
+    "carrier_servo": 1.55,
+    "tip_centre_u_rel": -10.0
+   },
+   {
+    "theta": 1.0,
+    "lift": 0.0,
+    "horn_carrier_overlap": 0.0,
+    "horn_link2": 2.7,
+    "carrier_link2_gap": 0.3,
+    "carrier_servo": 1.55,
+    "tip_centre_u_rel": -10.0
+   },
+   {
+    "theta": 3.0,
+    "lift": 0.0,
+    "horn_carrier_overlap": 0.0,
+    "horn_link2": 2.7,
+    "carrier_link2_gap": 0.3,
+    "carrier_servo": 1.55,
+    "tip_centre_u_rel": -10.02
+   },
+   {
+    "theta": 5.0,
+    "lift": 0.0,
+    "horn_carrier_overlap": 0.0,
+    "horn_link2": 2.7,
+    "carrier_link2_gap": 0.3,
+    "carrier_servo": 1.55,
+    "tip_centre_u_rel": -10.05
+   },
+   {
+    "theta": 7.0,
+    "lift": 0.0,
+    "horn_carrier_overlap": 0.0,
+    "horn_link2": 2.7,
+    "carrier_link2_gap": 0.3,
+    "carrier_servo": 1.55,
+    "tip_centre_u_rel": -10.1
+   },
+   {
+    "theta": 9.0,
+    "lift": 0.0,
+    "horn_carrier_overlap": 0.0,
+    "horn_link2": 2.7,
+    "carrier_link2_gap": 0.3,
+    "carrier_servo": 1.55,
+    "tip_centre_u_rel": -10.17
+   },
+   {
+    "theta": 11.0,
+    "lift": 0.0,
+    "horn_carrier_overlap": 0.0,
+    "horn_link2": 2.7,
+    "carrier_link2_gap": 0.3,
+    "carrier_servo": 1.55,
+    "tip_centre_u_rel": -10.26
+   },
+   {
+    "theta": 13.0,
+    "lift": 0.0,
+    "horn_carrier_overlap": 0.0,
+    "horn_link2": 2.7,
+    "carrier_link2_gap": 0.3,
+    "carrier_servo": 1.55,
+    "tip_centre_u_rel": -10.36
+   },
+   {
+    "theta": 15.0,
+    "lift": 0.0,
+    "horn_carrier_overlap": 0.0,
+    "horn_link2": 2.7,
+    "carrier_link2_gap": 0.3,
+    "carrier_servo": 1.55,
+    "tip_centre_u_rel": -10.48
+   },
+   {
+    "theta": 17.0,
+    "lift": 0.092,
+    "horn_carrier_overlap": 0.0002,
+    "horn_link2": 2.7,
+    "carrier_link2_gap": 0.3,
+    "carrier_servo": 1.55,
+    "tip_centre_u_rel": -10.61
+   },
+   {
+    "theta": 19.0,
+    "lift": 0.554,
+    "horn_carrier_overlap": 0.001,
+    "horn_link2": 2.7,
+    "carrier_link2_gap": 0.3,
+    "carrier_servo": 1.59,
+    "tip_centre_u_rel": -10.76
+   },
+   {
+    "theta": 21.0,
+    "lift": 1.016,
+    "horn_carrier_overlap": 0.0001,
+    "horn_link2": 2.7,
+    "carrier_link2_gap": 0.3,
+    "carrier_servo": 1.752,
+    "tip_centre_u_rel": -10.93
+   },
+   {
+    "theta": 23.0,
+    "lift": 1.47,
+    "horn_carrier_overlap": 0.0,
+    "horn_link2": 2.7,
+    "carrier_link2_gap": 0.3,
+    "carrier_servo": 2.004,
+    "tip_centre_u_rel": -11.11
+   },
+   {
+    "theta": 25.0,
+    "lift": 1.915,
+    "horn_carrier_overlap": 0.0004,
+    "horn_link2": 2.7,
+    "carrier_link2_gap": 0.3,
+    "carrier_servo": 2.311,
+    "tip_centre_u_rel": -11.31
+   },
+   {
+    "theta": 27.0,
+    "lift": 2.353,
+    "horn_carrier_overlap": 0.0006,
+    "horn_link2": 2.7,
+    "carrier_link2_gap": 0.3,
+    "carrier_servo": 2.653,
+    "tip_centre_u_rel": -11.53
+   },
+   {
+    "theta": 29.0,
+    "lift": 2.787,
+    "horn_carrier_overlap": 0.0,
+    "horn_link2": 2.7,
+    "carrier_link2_gap": 0.3,
+    "carrier_servo": 3.016,
+    "tip_centre_u_rel": -11.76
+   },
+   {
+    "theta": 31.0,
+    "lift": 3.21,
+    "horn_carrier_overlap": 0.0,
+    "horn_link2": 2.7,
+    "carrier_link2_gap": 0.3,
+    "carrier_servo": 3.386,
+    "tip_centre_u_rel": -12.0
+   },
+   {
+    "theta": 33.0,
+    "lift": 3.622,
+    "horn_carrier_overlap": 0.0006,
+    "horn_link2": 2.7,
+    "carrier_link2_gap": 0.3,
+    "carrier_servo": 3.757,
+    "tip_centre_u_rel": -12.26
+   },
+   {
+    "theta": 35.0,
+    "lift": 4.028,
+    "horn_carrier_overlap": 0.0004,
+    "horn_link2": 2.7,
+    "carrier_link2_gap": 0.3,
+    "carrier_servo": 4.13,
+    "tip_centre_u_rel": -12.53
+   },
+   {
+    "theta": 37.0,
+    "lift": 4.425,
+    "horn_carrier_overlap": 0.0,
+    "horn_link2": 2.7,
+    "carrier_link2_gap": 0.3,
+    "carrier_servo": 4.501,
+    "tip_centre_u_rel": -12.82
+   },
+   {
+    "theta": 39.0,
+    "lift": 4.81,
+    "horn_carrier_overlap": 0.0001,
+    "horn_link2": 2.7,
+    "carrier_link2_gap": 0.3,
+    "carrier_servo": 4.863,
+    "tip_centre_u_rel": -13.12
+   },
+   {
+    "theta": 41.0,
+    "lift": 5.181,
+    "horn_carrier_overlap": 0.001,
+    "horn_link2": 2.7,
+    "carrier_link2_gap": 0.3,
+    "carrier_servo": 5.217,
+    "tip_centre_u_rel": -13.43
+   },
+   {
+    "theta": 43.0,
+    "lift": 5.547,
+    "horn_carrier_overlap": 0.0002,
+    "horn_link2": 2.7,
+    "carrier_link2_gap": 0.3,
+    "carrier_servo": 5.55,
+    "tip_centre_u_rel": -13.76
+   },
+   {
+    "theta": 45.0,
+    "lift": 5.899,
+    "horn_carrier_overlap": 0.0,
+    "horn_link2": 2.7,
+    "carrier_link2_gap": 0.3,
+    "carrier_servo": 5.55,
+    "tip_centre_u_rel": -14.1
+   },
+   {
+    "theta": 47.0,
+    "lift": 6.238,
+    "horn_carrier_overlap": 0.0002,
+    "horn_link2": 2.7,
+    "carrier_link2_gap": 0.3,
+    "carrier_servo": 5.55,
+    "tip_centre_u_rel": -14.45
+   }
+  ],
+  "lift_down": 0.0,
+  "lift_up": 6.401,
+  "tip_centre_at_up_rel_u": -14.63,
+  "tab_u": [
+   -16.0,
+   2.0
+  ],
+  "pen_gap_down": 4.0,
+  "lift_starts_deg": 17.0
+ },
+ "layout": {
+  "pocket_takes_4x6_and_A6": true,
+  "draw_area_inside_card": true,
+  "cal_marks_in_pocket": true,
+  "park_on_plate": true,
+  "usb_slot_covers_receptacles": true,
+  "usb_gap_to_wall_mm": 3.86,
+  "dupont_keepouts": [
+   {
+    "row": "+y",
+    "hits": {},
+    "top_gap": 2.6
+   },
+   {
+    "row": "-y",
+    "hits": {},
+    "top_gap": 2.6
+   }
+  ],
+  "groove_to_notch": true,
+  "groove_to_wire_hole": true,
+  "wire_hole_inside_tower": true,
+  "mass_g": 364.0,
+  "com_worst_pose": [
+   21.6,
+   54.2
+  ],
+  "com_margin_mm": 94.2,
+  "shoulder_bending_Nmm_max": 80.2,
+  "elbow_bending_Nmm_max": 28.0,
+  "droop_allowance_mm": 4.0
+ },
+ "fail": [
+  "135 pen targets outside the servo window, e.g. [(-48.0, 55.0), (-48.0, 61.0), (-48.0, 67.0)]"
+ ]
+}

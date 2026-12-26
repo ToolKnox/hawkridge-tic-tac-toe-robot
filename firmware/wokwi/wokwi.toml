@@ -1,0 +1,6 @@
+# Wokwi simulation of the tic-tac-toe robot firmware (Wokwi for VS Code or the Wokwi CLI).
+# Build first: arduino-cli compile --fqbn esp32:esp32:esp32s3 --output-dir firmware/build firmware/ttt
+[wokwi]
+version = 1
+firmware = '../build/ttt.ino.merged.bin'
+elf = '../build/ttt.ino.elf'
