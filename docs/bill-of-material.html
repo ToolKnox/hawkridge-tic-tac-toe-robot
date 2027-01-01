@@ -27,6 +27,24 @@
     .primary-link { font-weight:700; color:#a44416; }
     .muted, .empty { color:var(--muted); }
     footer { border-top:1px solid var(--line); color:var(--muted); margin-top:2rem; padding-top:1rem; font-size:.9rem; }
+    @media screen and (max-width:700px) {
+      table, thead, tbody, tr, th, td { display:block; }
+      table { border:0; }
+      thead { position:absolute; width:1px; height:1px; overflow:hidden; clip:rect(0 0 0 0); white-space:nowrap; }
+      tr { display:grid; grid-template-columns:auto minmax(0,1fr); column-gap:1rem; border:1px solid var(--line); border-radius:12px; padding:.75rem .9rem; margin:0 0 .75rem; background:#fff; }
+      tr:nth-child(even) { background:#fbfcfd; }
+      td, tr:nth-child(even) td { padding:0; border:0; background:none; min-width:0; overflow-wrap:anywhere; }
+      .qty { width:auto; }
+      td:nth-child(n+3) { grid-column:1 / -1; margin-top:.7rem; }
+      td::before { display:block; margin-bottom:.15rem; font-size:.72rem; font-weight:600; text-transform:uppercase; letter-spacing:.05em; color:var(--muted); }
+      td:nth-child(1)::before { content:"Qty"; }
+      td:nth-child(2)::before { content:"Part"; }
+      td:nth-child(3)::before { content:"Buy / source link"; margin-bottom:.35rem; }
+      td:nth-child(4)::before { content:"Notes"; }
+      td:nth-child(4):empty { display:none; }
+      td:nth-child(3) a { display:flex; align-items:center; box-sizing:border-box; width:fit-content; max-width:100%; min-height:44px; margin:0 0 .6rem; padding:.5rem .9rem; border:1px solid var(--line); border-radius:10px; background:#fff; }
+      td:nth-child(3) a:last-child { margin-bottom:0; }
+    }
     @media print { header { color:#000; background:#fff; border-bottom:2px solid #000; } .meta a, .meta span { color:#000; border-color:#999; } a { color:#000; } }
     .more ul { columns:3 220px; padding-left:1.2rem; } .more li { margin:.3rem 0; }
   </style>
@@ -94,7 +112,7 @@
 <tr><td class="qty">1</td><td><strong>Wire stripper, 20-30 AWG</strong></td><td><a data-affiliate-link="1" data-affiliate-provider="aliexpress" href="https://s.click.aliexpress.com/e/_c4W6KZn4">AliExpress</a> <a data-affiliate-link="1" data-affiliate-provider="geniuslink" href="https://geni.us/RPdflXc">Amazon / Geniuslink</a></td><td>AliExpress: pick &quot;1PK-3001E&quot; (20-30 AWG). For the 22 AWG power leads.</td></tr>
 <tr><td class="qty">1</td><td><strong>Digital multimeter</strong></td><td><a data-affiliate-link="1" data-affiliate-provider="aliexpress" href="https://s.click.aliexpress.com/e/_c3LOf72K">AliExpress</a> <a data-affiliate-link="1" data-affiliate-provider="geniuslink" href="https://geni.us/DD7OS">Amazon / Geniuslink</a></td><td>Check the adapter polarity and 5 V at the lever connector before plugging in the servos.</td></tr></tbody></table></section>
 <section class="more"><h2>More projects <span>Bill of Material pages</span></h2><ul><li><a href="https://toolknox.github.io/hawkridge-ball-balancing-plate-robot/bill-of-material.html?utm_source=bom_page&amp;utm_medium=crosslink&amp;utm_campaign=tic-tac-toe-robot">Ball-Balancing Plate Robot (Raspberry Pi, Vision PID) - remix</a></li><li><a href="https://toolknox.github.io/hawkridge-lucidgloves-vr-haptic-gloves/bill-of-material.html?utm_source=bom_page&amp;utm_medium=crosslink&amp;utm_campaign=tic-tac-toe-robot">VR Force Feedback Gloves (ESP32) - remix of LucidGloves</a></li><li><a href="https://toolknox.github.io/hawkridge-contactless-3d-position-mouse/bill-of-material.html?utm_source=bom_page&amp;utm_medium=crosslink&amp;utm_campaign=tic-tac-toe-robot">3D Contactless Ultrasonic Mouse (Arduino Leonardo) - remix</a></li></ul></section>
-        <footer>This page is generated from the project Bill of Material data. Links may be affiliate links and help fund future builds.<p class="disclosure">As an Amazon Associate I earn from qualifying purchases. AliExpress links on this page are affiliate links too.</p></footer>
+        <footer>This page is generated from the project Bill of Material data. Links may be affiliate links and help fund future builds.<p class="disclosure">As an Amazon Associate I earn from qualifying purchases. AliExpress links on this page are affiliate links too.</p><p class="support"><a href="https://toolknox.github.io/hawkridge-apps/">Free browser tools for 3D printing: Hawkridge apps</a> · <a href="https://ko-fi.com/tomknox" target="_blank" rel="noopener">Support on Ko-fi</a></p></footer>
   </main>
 </body>
 </html>
